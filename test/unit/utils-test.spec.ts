@@ -3,13 +3,14 @@ import process from 'process'
 
 import { isNode, getNodeVersion } from '../../src/utils'
 
+vi.mock('process')
+
 describe('utils-test', () => {
   it('Detects node properly', () => {
     expect(isNode()).toEqual(true)
   })
 
   it('Detects node properly with babel-polyfill', () => {
-    vi.mock('process')
     const mockedProcess = process as MockedObject<typeof process>
     // @ts-expect-error
     mockedProcess.browser = true
