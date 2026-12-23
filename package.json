@@ -46,7 +46,7 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-replace": "^6.0.3",
     "@rollup/plugin-typescript": "^12.3.0",
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@types/lodash": "^4.17.6",
     "@types/node": "^24.10.1",
     "@types/qs": "^6.9.10",
@@ -67,7 +67,7 @@
     "rimraf": "^6.0.0",
     "rollup": "^4.54.0",
     "rollup-plugin-sourcemaps2": "^0.5.4",
-    "semantic-release": "^25.0.2",
+    "semantic-release": "^26.0.0",
     "typescript": "^5.4.5",
     "vitest": "^2.0.2"
   },
